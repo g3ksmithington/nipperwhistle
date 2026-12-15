@@ -1,0 +1,9 @@
+{
+  "nipperPath": "C:\\Program Files\\NipperStudio\\nipper.exe",
+  "reports": {
+    "security": true,
+    "audit": true,
+    "filter": false
+  },
+  "extraArguments": []
+}
